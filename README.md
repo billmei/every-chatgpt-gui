@@ -80,6 +80,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 
 ### Mobile
 
+- Off Grid AI Mobile | [iOS](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) | [Android](https://play.google.com/store/apps/details?id=ai.offgridmobile) | [source](https://github.com/off-grid-ai/OGAM)
 - Quock | [iOS](https://apps.apple.com/app/quock/id6785608333) | [source](https://github.com/matteocelani/quock)
 
 ## Not Open Source
