@@ -95,6 +95,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - InfernoAI | [demo](https://www.getinfernoai.com/)
 - KoalaChat | [demo](https://koala.sh/chat)
 - Mammouth | [demo](https://mammouth.ai/)
+- Morse | [demo](https://trymorse.ai/)
 - MyGPT | [demo](https://mygpt.thesamur.ai/)
 - Obscurify.ai | [demo](https://obscurify.ai/)
 - Poe | [demo](https://poe.com/)
