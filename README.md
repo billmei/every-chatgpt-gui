@@ -94,6 +94,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - AICamp | [demo](https://aicamp.so)
 - Chat with Work | [demo](https://chatwithwork.com/)
 - ChatKit | [demo](https://chatkit.app/)
+- Claudbar | [demo](https://claudbar.com/app)
 - Glama | [demo](https://glama.ai/chat)
 - grafychat | [demo](https://grafychat.com)
 - Horizon AI Template | [demo](https://horizon-ui.com/horizon-ai-template/)
