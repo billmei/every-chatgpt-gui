@@ -74,6 +74,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - GPT4All | [download](https://www.nomic.ai/gpt4all) | [source](https://github.com/nomic-ai/gpt4all)
 - GPTextual | [source](https://github.com/stefankirchfeld/gptextual)
 - Jan | [demo](https://jan.ai/) | [source](https://github.com/janhq/jan)
+- Keep | [download](https://github.com/sanderstekworkplace-blip/STEK-Keep/releases/latest) | [source](https://github.com/sanderstekworkplace-blip/STEK-Keep)
 - Marvin | [download](https://askmarvin.ai/) | [source](https://github.com/prefecthq/marvin)
 - Meraline | [download](https://github.com/Meldiron/meraline/releases/latest) | [source](https://github.com/Meldiron/meraline)
 - PyGPT | [demo](https://pygpt.net/) | [source](https://github.com/szczyglis-dev/py-gpt)
@@ -83,6 +84,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 
 ### Mobile
 
+- Keep | [Android](https://github.com/sanderstekworkplace-blip/STEK-Keep/releases/latest) | [source](https://github.com/sanderstekworkplace-blip/STEK-Keep)
 - Off Grid AI Mobile | [iOS](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) | [Android](https://play.google.com/store/apps/details?id=ai.offgridmobile) | [source](https://github.com/off-grid-ai/OGAM)
 - Quock | [iOS](https://apps.apple.com/app/quock/id6785608333) | [source](https://github.com/matteocelani/quock)
 
