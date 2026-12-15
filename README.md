@@ -76,6 +76,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - Jan | [demo](https://jan.ai/) | [source](https://github.com/janhq/jan)
 - Marvin | [download](https://askmarvin.ai/) | [source](https://github.com/prefecthq/marvin)
 - Meraline | [download](https://github.com/Meldiron/meraline/releases/latest) | [source](https://github.com/Meldiron/meraline)
+- Orkas | [download](https://orkas.ai/download/?source=gh_billmei_gui&download=1) | [source](https://github.com/Orkas-AI/Orkas)
 - PyGPT | [demo](https://pygpt.net/) | [source](https://github.com/szczyglis-dev/py-gpt)
 - Rapid-MLX Desktop | [download](https://rapidmlx.com/desktop) | [source](https://github.com/raullenchai/Rapid-MLX)
 - Sahkarmi | [download](https://sahkarmi.site/) | [source](https://github.com/ganguydhrubo/sahakarmi)
