@@ -120,6 +120,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - BoltAI | [download](https://boltai.app/)
 - ChatFrame | [download](https://www.chatframe.co)
 - ChatGPT Toolkit | [download](https://schmedu.com/tools/chatGpt)
+- ChatSpan AI | [download](https://github.com/shifulegend/chatspan-ai/releases/latest)
 - ChatWise | [download](https://chatwise.app?atp=bill)
 - EasyChat AI | [download](https://easychat-ai.app/)
 - FridayGPT | [download](https://www.fridaygpt.app/)
