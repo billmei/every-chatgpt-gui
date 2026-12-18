@@ -123,6 +123,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - ChatWise | [download](https://chatwise.app?atp=bill)
 - EasyChat AI | [download](https://easychat-ai.app/)
 - FridayGPT | [download](https://www.fridaygpt.app/)
+- Hedgehog | [download](https://askhedgehog.com)
 - IntelliBar | [download](https://intellibar.app)
 - LLMSymphony | [download](https://github.com/llmsymphonyclient/llmclient)
 - MacGPT | [download](https://www.macgpt.com/)
