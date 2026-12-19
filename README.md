@@ -107,6 +107,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - Obscurify.ai | [demo](https://obscurify.ai/)
 - Poe | [demo](https://poe.com/)
 - Quad Chat | [demo](https://www.quad.chat/)
+- RawModels | [demo](https://www.rawmodels.ai/)
 - Supernovas AI LLM | [demo](https://supernovasai.com/)
 - T3 Chat | [demo](https://t3.chat/)
 - TeamoRouter Playground | [demo](https://teamorouter.com/playground)
