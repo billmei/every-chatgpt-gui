@@ -17,6 +17,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - ChatGPT Lite | [demo](https://gptlite.vercel.app) | [source](https://github.com/blrchen/chatgpt-lite)
 - ChatGPT Minimal | [demo](https://chatgpt-minimal.vercel.app) | [source](https://github.com/blrchen/chatgpt-minimal)
 - ChatGPT-web | [demo](https://niek.github.io/chatgpt-web/) | [source](https://github.com/Niek/chatgpt-web)
+- ChatTable | [demo](https://garyxie-ing.github.io/chattable/) | [source](https://github.com/Garyxie-ing/chattable)
 - inferit | [demo](https://inferit.index.garden/) | [source](https://github.com/devidw/inferit)
 - LobeChat | [demo](https://lobechat.com/) | [source](https://github.com/lobehub/lobe-chat)
 - MyChatGPT | [demo](https://my-chat-gpt-lake.vercel.app/) | [source](https://github.com/Loeffeldude/my-chat-gpt)
