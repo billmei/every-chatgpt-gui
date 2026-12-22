@@ -133,6 +133,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - SUPgpt | [download](https://supgpt.app)
 - Tesseract | [download](https://tesseract.dev)
 - Tokeny | [download](https://tokeny-ai.com/)
+- Vinaa | [download](https://www.vinaa.ai/)
 - Walle | [download](https://www.wallestudio.com/)
 - Writers brew | [download](https://writersbrew.app)
 - Talky | [download](https://apps.apple.com/il/app/talky-your-llm-playground/id6446136018)
