@@ -32,6 +32,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - chatGPTBox | [source](https://github.com/josStorer/chatGPTBox) | [Firefox](https://addons.mozilla.org/firefox/addon/chatgptbox/) | [Chrome](https://chrome.google.com/webstore/detail/chatgptbox/eobbhoofkanlmddnplfhnmkfbnlhpbbo) | [Edge](https://microsoftedge.microsoft.com/addons/detail/fission-chatbox-best/enjmfilpkbbabhgeoadmdpjjpnahkogf)
 - ChatHub | [source](https://github.com/chathub-dev/chathub/) | [Chrome](https://chrome.google.com/webstore/detail/chathub-all-in-one-chatbo/iaakpnchhognanibcahlpcplchdfmgma) | [Edge](https://microsoftedge.microsoft.com/addons/detail/chathub-allinone-chat/kdlmggoacmfoombiokflpeompajfljga)
 - Superpower ChatGPT | [source](https://github.com/saeedezzati/superpower-chatgpt) | [Chrome](https://chrome.google.com/webstore/detail/superpower-chatgpt/amhmeenmapldpjdedekalnfifgnpfnkc) | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/superpower-chatgpt/)
+- Modelseed AI | [homepage](https://modelseed.dev/extensions/) | [source](https://github.com/uniteonline/modelseed-chrome-extensions) | [Edge](https://microsoftedge.microsoft.com/addons/detail/kfklfngedjemjhbekemckdfbjaemnmjc)
 
 ### Obsidian plugins
 
