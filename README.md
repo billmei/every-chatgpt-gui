@@ -74,6 +74,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - Desktop LLM Helper | [download](https://github.com/avin/desktop-llm-helper/releases/latest) | [source](https://github.com/avin/desktop-llm-helper)
 - GPT4All | [download](https://www.nomic.ai/gpt4all) | [source](https://github.com/nomic-ai/gpt4all)
 - GPTextual | [source](https://github.com/stefankirchfeld/gptextual)
+- Instrument | [download](https://instrument.work/) | [source](https://github.com/instrument-org/instrument)
 - Jan | [demo](https://jan.ai/) | [source](https://github.com/janhq/jan)
 - Marvin | [download](https://askmarvin.ai/) | [source](https://github.com/prefecthq/marvin)
 - Meraline | [download](https://github.com/Meldiron/meraline/releases/latest) | [source](https://github.com/Meldiron/meraline)
