@@ -105,6 +105,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 - Morse | [demo](https://trymorse.ai/)
 - MyGPT | [demo](https://mygpt.thesamur.ai/)
 - Obscurify.ai | [demo](https://obscurify.ai/)
+- Plura | [site](https://askplura.com) | [Edge](https://microsoftedge.microsoft.com/addons/detail/eoihdpkdjcpjogfeedcpfchecianokii) | [Firefox](https://addons.mozilla.org/firefox/addon/plura-compare-ai/)
 - Poe | [demo](https://poe.com/)
 - Quad Chat | [demo](https://www.quad.chat/)
 - Supernovas AI LLM | [demo](https://supernovasai.com/)
