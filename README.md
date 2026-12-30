@@ -117,6 +117,7 @@ If you want to add your app, feel free to open a pull request to add your app to
 
 ### Desktop
 
+- Ask Hedgehog | [download](https://askhedgehog.com)
 - Beam | [download](https://getbeam.ai)
 - BoltAI | [download](https://boltai.app/)
 - ChatFrame | [download](https://www.chatframe.co)
